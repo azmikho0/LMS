@@ -1,0 +1,12 @@
+Pustaka pihak ketiga yang disertakan di folder ini, tanpa perubahan isi
+(beberapa hanya dipadatkan):
+
+Bootstrap Reboot 5.3.9    MIT             https://getbootstrap.com
+Bootstrap Icons 1.13.2    MIT             https://icons.getbootstrap.com
+DOMPurify 3.5.2           Apache-2.0/MPL  https://github.com/cure53/DOMPurify
+Chart.js 4.6.4            MIT             https://www.chartjs.org
+ExcelJS 4.4.0             MIT             https://github.com/exceljs/exceljs
+qrcode-generator 2.0.4    MIT             https://github.com/kazuhikoarase/qrcode-generator
+jsQR 1.4.0                Apache-2.0      https://github.com/cozmo/jsQR
+Quill 2.0.3               BSD-3-Clause    https://quilljs.com
+Lora, Plus Jakarta Sans   OFL-1.1         https://fontsource.org

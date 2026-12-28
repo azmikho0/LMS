@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LMS Kelas</title>
+  <meta name="description" content="Ruang belajar daring: materi, tugas, kuis, presensi, dan nilai.">
+  <meta name="robots" content="noindex">
+  <!-- Hanya berkas dari folder ini, server Apps Script, dan pratinjau Drive/YouTube yang boleh dimuat -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://script.google.com https://*.googleusercontent.com; frame-src 'self' blob: https://drive.google.com https://www.youtube-nocookie.com; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#146B4B">
+  <link rel="preconnect" href="https://script.google.com">
+  <link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="48x48" href="./ikon/favicon-48.png">
+  <link rel="apple-touch-icon" href="./ikon/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="LMS Kelas">
+  <script src="./js/tema.js"></script>
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="./vendor/huruf/plus-jakarta-sans-latin-400-normal.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="./vendor/huruf/lora-latin-700-normal.woff2">
+  <link rel="stylesheet" href="./vendor/bootstrap-reboot.min.css">
+  <link rel="stylesheet" href="./vendor/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/config.js"></script>
+  <script defer src="./vendor/purify.min.js"></script>
+  <script defer src="./js/inti.js"></script>
+  <script defer src="./js/mahasiswa.js"></script>
+  <script defer src="./js/kuis.js"></script>
+  <script defer src="./js/aplikasi.js"></script>
+</head>
+<body>
+  <a class="lompat" href="#isi" data-a="lompat">Langsung ke isi</a>
+
+  <!-- Kerangka saat pertama dibuka; diganti isi sebenarnya begitu data siap -->
+  <div id="muat" role="status" aria-label="Memuat aplikasi">
+    <div class="muat-atas"><b>LMS Kelas</b><span>Menyiapkan kelas Anda</span></div>
+    <div class="muat-isi"><i class="rangka" style="height:22px;width:45%"></i><i class="rangka" style="height:150px"></i><i class="rangka" style="height:22px;width:35%"></i><i class="rangka" style="height:210px"></i></div>
+  </div>
+
+  <div id="app" hidden>
+    <!-- Bilah samping (komputer) -->
+    <aside id="samping" aria-label="Navigasi utama">
+      <div class="samping-merek"><b>LMS Kelas</b><span data-nama-dosen></span></div>
+      <nav id="nav-samping"></nav>
+      <div id="samping-mk"></div>
+    </aside>
+    <div id="badan">
+      <header id="atas"></header>
+      <div id="garis-sinkron" aria-hidden="true"></div>
+      <div id="luring" role="status" hidden><i class="bi bi-wifi-off" aria-hidden="true"></i><span>Tidak tersambung ke internet. Yang tampil adalah data terakhir.</span></div>
+      <main id="isi" tabindex="-1"></main>
+    </div>
+    <!-- Bilah bawah (HP) -->
+    <nav id="nav-bawah" aria-label="Navigasi utama"></nav>
+  </div>
+
+  <!-- Lapisan yang selalu berada di atas -->
+  <div id="lembar" hidden></div>
+  <div id="penuh" hidden></div>
+  <div id="peringatan" role="alertdialog" aria-modal="true" hidden></div>
+  <div id="pesan" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:24px">LMS Kelas memerlukan JavaScript. Nyalakan JavaScript di peramban Anda, lalu muat ulang halaman ini.</p></noscript>
+</body>
+</html>
